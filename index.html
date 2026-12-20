@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LO, YUN-TUNG — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home">LO, YUN-TUNG</a>
+    <nav aria-label="主選單">
+      <button id="aboutOpen" type="button">ABOUT</button>
+    </nav>
+  </header>
+  <main id="home">
+    <section class="hero hero-composition wrap">
+      <img src="asset-hero-composition.jpg" width="1920" height="1080" alt="人物插畫與標語 Think Then Draw">
+    </section>
+    <section class="works wrap" id="works" aria-labelledby="worksTitle">
+      <div class="section-heading"><h2 id="worksTitle">01 Selected Works</h2></div>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+    <section class="plan" id="plan" aria-labelledby="planTitle"><div class="wrap">
+      <div class="section-heading"><div><p class="eyebrow">02 Next Year</p><h2 id="planTitle">Goal: Environment Design</h2></div></div>
+      <p class="plan-intro">I will...</p>
+      <div class="plan-list">
+        <div><span>01—02 月</span><strong>透視與空間基礎</strong><p>練習透視、光影與空間構成。</p></div>
+        <div><span>03—04 月</span><strong>世界觀與場景提案</strong><p>整理故事背景、場景氣氛與視覺方向。</p></div>
+        <div><span>05—06 月</span><strong>完成 2D 場景作品</strong><p>將提案發展成完整的場景插畫。</p></div>
+        <div><span>07—08 月</span><strong>Blender 灰模輔助</strong><p>建立簡單空間模型，研究鏡頭與構圖。</p></div>
+        <div><span>09—10 月</span><strong>AI 協作與設計迭代</strong><p>探索構想，整理設計修改的過程。</p></div>
+        <div><span>11 月</span><strong>遊戲引擎場景預覽</strong><p>嘗試在引擎中呈現場景與氛圍。</p></div>
+        <div><span>12 月</span><strong>整理作品集並開始求職</strong><p>編排作品說明與最終展示內容。</p></div>
+      </div>
+    </div></section>
+  </main>
+  <footer class="wrap footer"><span>LO, YUN-TUNG / Portfolio</span></footer>
+  <dialog id="about" class="about-drawer" aria-labelledby="aboutTitle">
+    <div class="drawer-top"><span class="eyebrow">ABOUT</span><button class="close" type="button" data-close="about" aria-label="關閉 About">×</button></div>
+    <h2 id="aboutTitle">LO, YUN-TUNG</h2>
+    <p>我對插畫、分鏡與視覺敘事感興趣，透過線條、色彩與構圖探索故事的呈現方式。</p>
+    <div class="contact"><h3>聯絡方式</h3><div id="contactDetails"></div></div>
+  </dialog>
+  <dialog id="detail" class="detail" aria-label="作品圖片瀏覽">
+    <div class="lightbox-viewport" id="lightboxViewport"><img id="detailImage" alt="" draggable="false"></div>
+    <button class="lightbox-close" type="button" data-close="detail" aria-label="關閉燈箱">×</button>
+    <button class="lightbox-prev" id="prev" type="button" aria-label="上一張">‹</button>
+    <button class="lightbox-next" id="next" type="button" aria-label="下一張">›</button>
+    <div class="lightbox-zoom" id="lightboxZoom" hidden>
+      <button id="zoomOut" type="button" aria-label="縮小圖片">−</button>
+      <button id="zoomIn" type="button" aria-label="放大圖片">＋</button>
+    </div>
+  </dialog>
+  <button id="backToTop" class="back-to-top" type="button" aria-label="回到頁面頂端" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg></button>
+  <script src="site.js"></script>
+</body>
+</html>
